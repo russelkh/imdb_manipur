@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manipuri MovieDB</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <div class="container header-row">
+      <h1 class="logo underline">Manipuri <span class="logo-accent underline">MovieDB</span></h1>
+      <input type="text" id="searchBar" placeholder="Search movies..." />
+    </div>
+  </header>
+
+  <main>
+    <section class="actors-section container">
+      <h2 class="section-title underline">Popular Actors</h2>
+      <div id="actorsRow" class="actors-row"></div>
+    </section>
+
+    <section class="movies-section container">
+      <h2 class="section-title underline">Trending Movies</h2>
+      <div id="moviesList" class="movies-row"></div>
+    </section>
+
+    <section class="news-section container">
+      <h2 class="section-title underline">Top News</h2>
+      <ul class="news-list">
+        <li>🎬 <b>Phijigee Mani</b> selected for international film fest 2025!</li>
+        <li>⭐ Veteran actor Oinam Bembem Devi receives Lifetime Achievement Award.</li>
+        <li>🎥 Big-budget Manipuri film <b>Loktak Dream</b> announced for 2026.</li>
+      </ul>
+    </section>
+
+    <section class="comments-section container">
+      <h2 class="section-title underline">Comments</h2>
+      <form id="commentForm" autocomplete="off">
+        <input type="text" id="commentInput" placeholder="Write a comment..." required />
+        <button type="submit">Post</button>
+      </form>
+      <ul id="commentsList" class="comments-list"></ul>
+    </section>
+  </main>
+
+  <div id="sidePreview" class="side-preview hidden">
+    <div class="side-preview-content">
+      <button class="close-btn" id="sidePreviewClose" aria-label="Close">&times;</button>
+      <div class="side-preview-flex">
+        <div class="side-preview-left" id="sidePreviewLeft"></div>
+        <div class="side-preview-right">
+          <h3 class="side-cast-title">Cast</h3>
+          <div id="sidePreviewCast" class="side-cast-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <span>Inspired by IMDb • MVP by russelkh</span>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
